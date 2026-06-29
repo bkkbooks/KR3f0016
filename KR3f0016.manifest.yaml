@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR3f0016/v1
+canonical_location: https://kanripo.org/bkk/KR3f0016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 圜容較義
+  date: '2015-08-24 23:09:42.556012'
+  source:
+    repository: kanripo
+    path: KR3f0016
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0016_000.yaml, hash: 'sha256:1ea65f72f770c13cabf86eef40430ab7cbe132462ad9cd6cc4d39f6b6b09634e'}
+  - {seq: 1, filename: KR3f0016_001.yaml, hash: 'sha256:521199dcc96443c63118649d59d8cd9c754ac56f3e8fff1c17eb478efc42a22a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0016_000.markers.yaml, hash: 'sha256:9c366012c9a31112cb734872df3aeb7b4e83bd24d4bea1dffca618a2b4dfd3e0'}
+  - {seq: 1, role: markers, filename: assets/KR3f0016_001.markers.yaml, hash: 'sha256:df69a60424b78a887c123970564d82a5c1db400dec7b8b7db3f8cfb5c37c4d37'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0016_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 347
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3f0016_WYG_000-3a
+    span:
+    - body
+    - 347
+    - 1417
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0016_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8720
+  label: 圜容較義
+  type: section
+  level: 1
+hash: sha256:50272bd88e37cc0e4cb71b95c3032f671af8f794b54346a39f8b53b75ebd7bc0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
