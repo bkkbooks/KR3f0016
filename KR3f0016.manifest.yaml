@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR3f0016_000.yaml, hash: 'sha256:e5e82cfcbb7e02dff5c36f462872f2f16dc081bf779adc9b8b89c8d25c4067b2'}
   - {seq: 1, filename: KR3f0016_001.yaml, hash: 'sha256:ebf2bc43c8c87b857a356c963adbbd0fcb2e70aabb152422698acf3e33149811'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3f0016_000.markers.yaml, hash: 'sha256:7ef055512a097805d23ad831e59215c5b26f0df67a3a8e219ad16d5d24b0729c'}
-  - {seq: 1, role: markers, filename: assets/KR3f0016_001.markers.yaml, hash: 'sha256:451d9046da35f8f0378155af3d0edff0793884db56d1b96e13057f913e540479'}
+  - {seq: 0, role: markers, filename: assets/KR3f0016_000.markers.yaml, hash: 'sha256:0d9ff4caa6236d2b4135c8904cd6f954eb0f8bd9ec684d929eb7884b6c6f8552'}
+  - {seq: 1, role: markers, filename: assets/KR3f0016_001.markers.yaml, hash: 'sha256:77a603ffd53916ee126c87ad00f77679ef5dc83fbceb98ca62b3cb6b0184f017'}
 table_of_contents:
 - ref:
     seq: 0
@@ -56,7 +56,7 @@ table_of_contents:
   label: 圜容較義
   type: section
   level: 1
-hash: sha256:f216940e322c389f252e90b66315a553a84f5c5de379f85aaf4fb0174b66a131
+hash: sha256:25dc414343a3fb0dcc92db71208403ff92e2eecd73096a460d399dd9f7ae9fdf
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
